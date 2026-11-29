@@ -10,8 +10,8 @@
 ```console
 git@hub:~$ whoami
 An aerospace engineer working in software development
-I am a software engineer from Portugal - (mainly) backend dev.  (Kotlin, Java and Spring Boot)
-I love coffee, working out and stand-up comedy
+I am a backend software engineer from Portugal.  (Kotlin, Java and Spring Boot)
+
 ```
 
 <!-- 
